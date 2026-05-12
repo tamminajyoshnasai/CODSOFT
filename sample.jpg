@@ -1,10 +1,13 @@
-from PIL import Image
+from PIL import Image, ImageDraw
 
-image_path = "sample.jpg"
+# Create blank image
+img = Image.new("RGB", (400, 300), color="lightblue")
 
-try:
-    img = Image.open(image_path)
-    img.show()
-    print("Image loaded successfully!")
-except:
-    print("Check: file name or file location is wrong")
+# Draw simple text on image
+draw = ImageDraw.Draw(img)
+draw.text((120, 130), "Sample Image", fill="black")
+
+# Save as sample.jpg in your CODSOFT folder
+img.save(r"C:\Users\jyosh\OneDrive\Desktop\CODSOFT\sample.jpg")
+
+print("sample.jpg created successfully!")
