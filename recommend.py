@@ -1,16 +1,25 @@
 movies = {
     "action": ["Avengers", "Batman", "John Wick"],
     "comedy": ["Mr Bean", "Jumanji", "The Mask"],
-    "romance": ["Titanic", "Notebook", "La La Land"]
+    "romance": ["Titanic", "The Notebook", "La La Land"],
+    "horror": ["Conjuring", "Annabelle", "Insidious"]
 }
 
-genre = input("Enter genre: ").lower()
+print("Movie Recommendation System")
+print("Available genres:")
+print("- action")
+print("- comedy")
+print("- romance")
+print("- horror")
+
+genre = input("Enter your favorite genre: ").lower()
 
 if genre in movies:
-    print("Recommended Movies:")
-    
+
+    print("\nRecommended Movies:")
+
     for movie in movies[genre]:
-        print(movie)
+        print("-", movie)
 
 else:
-    print("Genre not found")
+    print("Sorry! Genre not found.")
