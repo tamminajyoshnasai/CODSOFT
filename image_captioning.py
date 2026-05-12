@@ -5,7 +5,7 @@ from PIL import Image
 captioner = pipeline("image-to-text")
 
 # Open image
-image = Image.open("sample.jpg")
+image = Image.open(r"C:\Users\jyosh\OneDrive\Desktop\CODSOFT\sample.jpg")
 
 # Generate caption
 result = captioner(image)

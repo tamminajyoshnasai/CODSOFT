@@ -1,0 +1,10 @@
+from PIL import Image
+
+image_path = "sample.jpg"
+
+try:
+    img = Image.open(image_path)
+    img.show()
+    print("Image loaded successfully!")
+except:
+    print("Check: file name or file location is wrong")
